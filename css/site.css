@@ -304,3 +304,7 @@ details.more[open] summary { margin-bottom: 8px; }
 .reco-full p { font-size: 15px; margin-top: 8px; }
 .reco-full p:first-child { margin-top: 0; }
 .reco-source { margin-top: 24px; font-size: 15px; }
+
+/* Subtítulos dentro de Resultados */
+.results-sub { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 650; margin: 0 0 14px; }
+.grid + .results-sub { margin-top: 36px; }
