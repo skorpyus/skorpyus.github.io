@@ -71,13 +71,13 @@ a:hover { color: var(--accent-strong); }
   border-bottom: 1px solid var(--border);
 }
 .nav { display: flex; align-items: center; justify-content: space-between; height: var(--nav-h); gap: 16px; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: -.01em; }
+.brand { white-space: nowrap; display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: -.01em; }
 .brand-mark {
   width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center;
   background: var(--accent); color: #fff; font-size: 14px; font-weight: 700;
 }
 .nav-links { display: flex; align-items: center; gap: 4px; list-style: none; }
-.nav-links a {
+.nav-links a { white-space: nowrap;
   display: block; padding: 8px 12px; border-radius: 8px;
   color: var(--muted); text-decoration: none; font-size: 15px; font-weight: 500;
 }
@@ -96,7 +96,7 @@ a:hover { color: var(--accent-strong); }
 }
 .nav-toggle svg { margin: auto; }
 
-@media (max-width: 820px) {
+@media (max-width: 1040px) {
   .nav-toggle { display: grid; place-items: center; }
   .nav-links {
     display: none; position: absolute; left: 0; right: 0; top: var(--nav-h);
@@ -286,3 +286,21 @@ details.more[open] summary { margin-bottom: 8px; }
 .areas-row { margin-top: 28px; }
 .areas-row h3 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 650; }
 .areas-row .tag { font-size: 14px; padding: 5px 12px; background: var(--bg); }
+.alt .contact-list a { background: var(--bg); }
+
+/* Recomendaciones */
+.reco { display: flex; flex-direction: column; gap: 14px; margin: 0; }
+.reco-mark { color: var(--accent); opacity: .55; }
+.reco blockquote { margin: 0; }
+.reco-lead { font-size: 19px; line-height: 1.45; font-weight: 600; letter-spacing: -.01em; color: var(--text) !important; margin: 0 !important; }
+.reco-author { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 4px; }
+.reco-author strong { display: block; font-weight: 650; font-size: 16px; }
+.reco-author small { display: block; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.reco-avatar {
+  flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: .02em;
+}
+.reco details.more { margin-top: 0; border-top: 1px solid var(--border); padding-top: 12px; }
+.reco-full p { font-size: 15px; margin-top: 8px; }
+.reco-full p:first-child { margin-top: 0; }
+.reco-source { margin-top: 24px; font-size: 15px; }
